@@ -2,8 +2,8 @@
 @font-face{font-family:Gabarito;src:url(fonts/gabarito-asterisk.woff2) format('woff2');font-weight:400 900;font-display:swap}
 @font-face{font-family:'Young Serif';src:url(fonts/young-serif.woff2) format('woff2');font-display:swap}
 @font-face{font-family:'Hanken Grotesk';src:url(fonts/hanken-grotesk-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
-:root{--bg:#f6f1ea;--panel:#fffdf9;--text:#2b2621;--muted:#6b6259;--line:#e6ddd1;--accent:#c4480a}
-@media (prefers-color-scheme:dark){:root{--bg:#1c1916;--panel:#24201c;--text:#efe8df;--muted:#b3a99d;--line:#3a332c;--accent:#f08a4b}}
+:root{--bg:#f7f6f3;--panel:#ffffff;--text:#1f2321;--muted:#636a67;--line:#e3e5e2;--accent:#1d6b66}
+@media (prefers-color-scheme:dark){:root{--bg:#151817;--panel:#1e2221;--text:#e9eeec;--muted:#9aa5a1;--line:#2e3432;--accent:#4db6ac}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 'Hanken Grotesk',system-ui,sans-serif}
 .wrap{max-width:720px;margin:0 auto;padding:32px 16px 64px}
